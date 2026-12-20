@@ -20,7 +20,7 @@
 
 <!-- SOCIAL LINKS -->
 <p>
-<a href="https://www.linkedin.com/in/rsdk/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://https://rsdk1.github.io/my-portfolio/"><img src="https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a> <a href="mailto:rs.dk.00001@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> 
+<a href="https://www.linkedin.com/in/rsdk/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://rsdk1.github.io/my-portfolio/"><img src="https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a> <a href="mailto:rs.dk.00001@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> 
 </p>
 
 </div>
@@ -33,7 +33,7 @@
 
 
 
-💼 **1+ Years in QA Automation Engineer (Web & Mobile Testing Specialist)**
+💼 **2+ Years in QA Automation Engineer (Web & Mobile Testing Specialist)**
 
 🔭 Currently working on **[playwright-framework](https://github.com/rsdk1/playwright-framework.git)**
 
