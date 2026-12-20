@@ -152,10 +152,6 @@
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=rsdk1&repo=ai-playwright-integration&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=70a5fd&text_color=c9d1d9" />
 </a>
 
-<a href="https://github.com/rsdk1/javascript-training">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rsdk1&repo=javascript-training&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=70a5fd&text_color=c9d1d9" />
-</a>
-
 </div>
 ### 📊 Top Repositories
 
@@ -203,22 +199,6 @@
       <td><img src="https://img.shields.io/badge/HTML-gray?style=flat-square"/></td>
     </tr>
 
-  <tr>
-      <td><a href="https://github.com/rsdk1/medius-assignment-automation"><b>medius-assignment-automation</b></a></td>
-      <td>Google Form automation using Playwright</td>
-      <td><img src="https://img.shields.io/badge/0-gold?style=flat-square&logo=star"/></td>
-      <td><img src="https://img.shields.io/badge/0-blue?style=flat-square&logo=git"/></td>
-      <td><img src="https://img.shields.io/badge/JavaScript-gray?style=flat-square"/></td>
-    </tr>
-
-  <tr>
-      <td><a href="https://github.com/rsdk1/kotlin-practice"><b>kotlin-practice</b></a></td>
-      <td>Kotlin learning & practice programs</td>
-      <td><img src="https://img.shields.io/badge/0-gold?style=flat-square&logo=star"/></td>
-      <td><img src="https://img.shields.io/badge/0-blue?style=flat-square&logo=git"/></td>
-      <td><img src="https://img.shields.io/badge/Kotlin-gray?style=flat-square"/></td>
-    </tr>
-
   </tbody>
 </table>
 
@@ -238,6 +218,7 @@
 |:-------------:|:---------:|
 | 📅 3+ Years on GitHub | ✅ Unlocked |
 | 💻 JavaScript Expert | ✅ Unlocked |
+| 💻 LLM Testing Expert | ✅ Unlocked |
 | 💻 Playwright Automation Expert | ✅ Unlocked |
 
 </div>
@@ -275,7 +256,7 @@
 
 **I'm always interested in collaborating on exciting projects!**
 
-<a href="https://www.linkedin.com/in/rsdk/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://rsdk.my.canva.site/"><img src="https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a> <a href="mailto:rs.dk.00001@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> 
+<a href="https://www.linkedin.com/in/rsdk/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://rsdk1.github.io/my-portfolio/"><img src="https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a> <a href="mailto:rs.dk.00001@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> 
 
 📫 **Reach out** — I'd love to hear from you!
 
