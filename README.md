@@ -93,26 +93,26 @@
 <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="playwright"/>
 <img src="https://img.shields.io/badge/Maestro-F7DF1E?style=for-the-badge&logo=Maestro&logoColor=black" alt="Maestro"/>
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="postman"/>
-<img src="https://img.shields.io/badge/Burp Suite-0089CF?style=for-the-badge&logo=Burp Suite&logoColor=white" alt="Burp Suite"/>
-<img src="https://img.shields.io/badge/OWSAP ZAP-4169E1?style=for-the-badge&logo=OWSAP ZAP&logoColor=white" alt="OWSAP ZAP"/>
-<img src="https://img.shields.io/badge/DBeaver-4479A1?style=for-the-badge&logo=DBeaver&logoColor=white" alt="DBeaver"/>
+<img src="https://img.shields.io/badge/Burp%20Suite-0089CF?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
+<img src="https://img.shields.io/badge/OWASP%20ZAP-4169E1?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP ZAP"/>
+<img src="https://img.shields.io/badge/DBeaver-4479A1?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver"/>
 </div>
 
 </td>
 <td valign="top" width="33%">
 
-<h3 align="center">💻 Development</h3>
+<h3 align="center">💻 AI & Development</h3>
 <br/>
 <div align="center">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/JavaScript%20%2F%20TypeScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript / TypeScript"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="nodejs"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="postgresql"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="mysql"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/>
+<img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot"/>
+<img src="https://img.shields.io/badge/Ollama%20(Llama%203.2)-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama Llama 3.2"/>
+<img src="https://img.shields.io/badge/Playwright%20MCP-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright MCP"/>
+<img src="https://img.shields.io/badge/LLM%20Testing%20%7C%20Prompt%20Testing-8A2BE2?style=for-the-badge" alt="LLM Prompt Testing"/>
+<img src="https://img.shields.io/badge/Promptfoo-6C47FF?style=for-the-badge" alt="Promptfoo"/>
 </div>
 
 </td>
@@ -140,16 +140,16 @@
 
 <div align="center">
 
-<a href="https://github.com/rsdk1/playwright-framework">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rsdk1&repo=playwright-framework&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=70a5fd&text_color=c9d1d9" />
-</a>
-
-<a href="https://github.com/rsdk1/playwright-javaScript-automation-practice">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rsdk1&repo=playwright-javaScript-automation-practice&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=70a5fd&text_color=c9d1d9" />
+<a href="https://github.com/rsdk1/ai-llm-evaluation">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rsdk1&repo=ai-llm-evaluation&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=70a5fd&text_color=c9d1d9" />
 </a>
 
 <a href="https://github.com/rsdk1/ai-playwright-integration">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=rsdk1&repo=ai-playwright-integration&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=70a5fd&text_color=c9d1d9" />
+</a>
+
+<a href="https://github.com/rsdk1/rag-from-scratch">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rsdk1&repo=rag-from-scratch&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=70a5fd&text_color=c9d1d9" />
 </a>
 
 </div>
@@ -191,19 +191,11 @@
       <td><img src="https://img.shields.io/badge/JavaScript-gray?style=flat-square"/></td>
     </tr>
 
-  <tr>
-      <td><a href="https://github.com/rsdk1/playwright-javaScript-automation-practice"><b>playwright-javaScript-automation-practice</b></a></td>
-      <td>Playwright practice scripts</td>
-      <td><img src="https://img.shields.io/badge/0-gold?style=flat-square&logo=star"/></td>
-      <td><img src="https://img.shields.io/badge/0-blue?style=flat-square&logo=git"/></td>
-      <td><img src="https://img.shields.io/badge/HTML-gray?style=flat-square"/></td>
-    </tr>
-
   </tbody>
 </table>
 
 <p align="center">
-  <i>💡 Total of <b>11</b> repositories</i>
+  <i>💡 Total of <b>16</b> repositories</i>
 </p>
 
 
@@ -235,7 +227,7 @@
 
 
 <td align="center">
-<img src="https://img.shields.io/badge/📦_Repositories-11-green?style=for-the-badge" alt="Repos"/>
+<img src="https://img.shields.io/badge/📦_Repositories-16-green?style=for-the-badge" alt="Repos"/>
 </td>
 <td align="center">
 <img src="https://img.shields.io/badge/👥_Followers-10M-purple?style=for-the-badge" alt="Followers"/>
