@@ -69,6 +69,7 @@
   <img src="https://github-readme-stats.vercel.app/api?username=rsdk1&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub Rank Card"/>
 </div>
 
+ <div align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rsdk1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=cpp,c%2B%2B" alt="Most Used Languages"/>
 </div>
 
