@@ -80,18 +80,10 @@
 </div>
 
 <!-- GitHub Trophies -->
-## 🎯 GitHub Milestones
+## 🏆 GitHub Trophies
 
 <div align="center">
-
-  <img src="https://img.shields.io/badge/Repositories-16-70a5fd?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
-
-  <img src="https://img.shields.io/badge/Projects-3-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="Featured Projects"/>
-
-  <img src="https://img.shields.io/badge/Focus-AI%20Quality%20Engineering-2EA44F?style=for-the-badge" alt="AI Quality Engineering"/>
-
-  <img src="https://img.shields.io/badge/Journey-QA%20to%20AI%20Testing-FF6C37?style=for-the-badge" alt="QA to AI Testing"/>
-
+  <img src="https://github-profile-trophy.vercel.app/?username=rsdk1&theme=onedark&no-frame=true&column=7" alt="GitHub Trophies"/>
 </div>
 
 ---
