@@ -76,7 +76,7 @@
 
 <!-- GitHub Trophies -->
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rsdk1&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=5" alt="Trophy"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=rsdk1&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=10" alt="GitHub Profile Trophies"/>
 </div>
 
 ---
@@ -167,25 +167,22 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/rsdk1/rsdk1"><b>rsdk1</b></a></td>
-      <td>No description</td>
-      <td><img src="https://img.shields.io/badge/0-gold?style=flat-square&logo=star"/></td>
-      <td><img src="https://img.shields.io/badge/0-blue?style=flat-square&logo=git"/></td>
-      <td><img src="https://img.shields.io/badge/N%2FA-gray?style=flat-square"/></td>
-    </tr>
-
-  <tr>
-      <td><a href="https://github.com/rsdk1/ai-playwright-integration"><b>ai-playwright-integration</b></a></td>
-      <td>Basic UI automation with clean code</td>
+      <td><a href="https://github.com/rsdk1/ai-llm-evaluation"><b>ai-llm-evaluation</b></a></td>
+      <td>Automated LLM response evaluation and prompt testing framework</td>
       <td><img src="https://img.shields.io/badge/0-gold?style=flat-square&logo=star"/></td>
       <td><img src="https://img.shields.io/badge/0-blue?style=flat-square&logo=git"/></td>
       <td><img src="https://img.shields.io/badge/JavaScript-gray?style=flat-square"/></td>
-    </tr>
-
-    
+</tr>
+<tr>
+      <td><a href="https://github.com/rsdk1/rag-from-scratch"><b>rag-from-scratch</b></a></td>
+      <td>Local RAG-based financial research assistant using PDF documents</td>
+      <td><img src="https://img.shields.io/badge/0-gold?style=flat-square&logo=star"/></td>
+      <td><img src="https://img.shields.io/badge/0-blue?style=flat-square&logo=git"/></td>
+      <td><img src="https://img.shields.io/badge/Python-gray?style=flat-square"/></td>
+</tr>
   <tr>
-      <td><a href="https://github.com/rsdk1/playwright-framework"><b>playwright-framework</b></a></td>
-      <td>End-to-end UI test automation framework</td>
+      <td><a href="https://github.com/rsdk1/ai-playwright-integration"><b>ai-playwright-integration</b></a></td>
+      <td>Basic UI automation with clean code</td>
       <td><img src="https://img.shields.io/badge/0-gold?style=flat-square&logo=star"/></td>
       <td><img src="https://img.shields.io/badge/0-blue?style=flat-square&logo=git"/></td>
       <td><img src="https://img.shields.io/badge/JavaScript-gray?style=flat-square"/></td>
@@ -208,7 +205,7 @@
 
 | 🏆 Achievement | 📊 Status |
 |:-------------:|:---------:|
-| 📅 3+ Years on GitHub | ✅ Unlocked |
+| 📅 4+ Years on GitHub | ✅ Unlocked |
 | 💻 JavaScript Expert | ✅ Unlocked |
 | 💻 LLM Testing Expert | ✅ Unlocked |
 | 💻 Playwright Automation Expert | ✅ Unlocked |
