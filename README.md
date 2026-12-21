@@ -75,15 +75,10 @@
   <img src="https://streak-stats.demolab.com?user=rsdk1&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </div>
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rsdk1&theme=tokyonight&no-frame=true&no-bg=true&column=4" alt="GitHub Trophies"/>
-</div>
-
 <!-- GitHub Trophies -->
 ## 🏆 GitHub Trophies
-
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rsdk1&theme=onedark&no-frame=true&column=7" alt="GitHub Trophies"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=rsdk1&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub Rank Card"/>
 </div>
 
 ---
