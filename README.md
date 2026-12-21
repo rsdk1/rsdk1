@@ -66,19 +66,14 @@
 ## 🔥 GitHub Analytics
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=rsdk1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=rsdk1&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub Rank Card"/>
+</div>
 
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rsdk1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=cpp,c%2B%2B" alt="Most Used Languages"/>
 </div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=rsdk1&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</div>
-
-<!-- GitHub Trophies -->
-## 🏆 GitHub Trophies
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rsdk1&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub Rank Card"/>
 </div>
 
 ---
