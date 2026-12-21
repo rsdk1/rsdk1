@@ -29,9 +29,7 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png" alt="Technologist" width="30" height="30" /> About Me
 
-<div align="right">
-  <img src="https://img.shields.io/badge/Most_Used-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Most Used Language: JavaScript"/>
-</div>
+<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rsdk1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" width="320" alt="Top Languages"/>
 
 
 
@@ -69,7 +67,7 @@
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rsdk1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=70a5fd&text_color=ffffff&count_private=true"/>
-  <img height="180em" src="./assets/ai-circle.svg" alt="AI"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rsdk1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=ffffff&langs_count=8"/>
 </div>
 
 <div align="center">
@@ -78,8 +76,7 @@
 
 <!-- GitHub Trophies -->
 <div align="center">
-  <h2>🏆 GitHub Trophies</h2>
-  <img src="https://github-profile-trophy.vercel.app/?username=rsdk1&theme=tokyonight&column=7&margin-w=5&margin-h=15" alt="GitHub trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=rsdk1&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=5" alt="Trophy"/>
 </div>
 
 ---
