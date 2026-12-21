@@ -80,17 +80,17 @@
 </div>
 
 <!-- GitHub Trophies -->
-## 🏅 GitHub Achievements
+## 🎯 GitHub Milestones
 
 <div align="center">
 
-  <img src="https://img.shields.io/badge/ACHIEVEMENT-Pull%20Shark-2EA44F?style=for-the-badge&logo=github" alt="Pull Shark"/>
+  <img src="https://img.shields.io/badge/Repositories-16-70a5fd?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
 
-  <img src="https://img.shields.io/badge/ACHIEVEMENT-Quickdraw-blue?style=for-the-badge&logo=github" alt="Quickdraw"/>
+  <img src="https://img.shields.io/badge/Projects-3-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="Featured Projects"/>
 
-  <img src="https://img.shields.io/badge/ACHIEVEMENT-Galaxy%20Brain-purple?style=for-the-badge&logo=github" alt="Galaxy Brain"/>
+  <img src="https://img.shields.io/badge/Focus-AI%20Quality%20Engineering-2EA44F?style=for-the-badge" alt="AI Quality Engineering"/>
 
-  <img src="https://img.shields.io/badge/ACHIEVEMENT-Arctic%20Code%20Vault-00AEEF?style=for-the-badge&logo=github" alt="Arctic Code Vault"/>
+  <img src="https://img.shields.io/badge/Journey-QA%20to%20AI%20Testing-FF6C37?style=for-the-badge" alt="QA to AI Testing"/>
 
 </div>
 
