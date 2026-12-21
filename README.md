@@ -80,8 +80,19 @@
 </div>
 
 <!-- GitHub Trophies -->
+<!-- GitHub Profile Highlights -->
+## 🏆 GitHub Profile Highlights
+
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rsdk1&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=10" alt="GitHub Profile Trophies"/>
+
+  <img src="https://komarev.com/ghpvc/?username=rsdk1&label=Profile%20Views&color=blue&style=for-the-badge" alt="Profile Views"/>
+
+  <img src="https://img.shields.io/github/followers/rsdk1?label=Followers&style=for-the-badge&color=blue" alt="GitHub Followers"/>
+
+  <img src="https://img.shields.io/github/stars/rsdk1?affiliations=OWNER&style=for-the-badge&color=yellow" alt="GitHub Stars"/>
+
+  <img src="https://img.shields.io/badge/Open%20Source-Contributor-success?style=for-the-badge&logo=github" alt="Open Source"/>
+
 </div>
 
 ---
