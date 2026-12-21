@@ -35,17 +35,17 @@
 
 💼 **2+ Years in QA Automation Engineer (Web & Mobile Testing Specialist)**
 
-🔭 Currently working on **[playwright-framework](https://github.com/rsdk1/playwright-framework.git)**
+🔭 Currently working on **[llm-evalution](https://github.com/rsdk1/ai-llm-evaluation.git)**
 
 🌱 Currently learning:**Artificial Intelligence**
 
 💬 Ask me about: **Test Automation/Playwright/Javascript**
 
-🎓 Certifications: **ISTQB Foundation Level | Postman API fundamentals student Expert | Certified Professional Coder (CPC) | Artificial Intelligence Workshop**
+🎓 Certifications: **AI QA Certification: Mastering Agentic Testing | Claude Code in Action  | Postman API fundamentals student Expert | Certified Professional Coder (CPC)| ISTQB Foundation Level**
 
 ⚡ Fun fact: **My tests run faster than my coffee cools ☕**
 
-📦 **11** repositories | 👥 **10M** followers
+📦 **16** repositories | 👥 **10M** followers
 
 <br clear="right"/>
 
@@ -93,9 +93,9 @@
 <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="playwright"/>
 <img src="https://img.shields.io/badge/Maestro-F7DF1E?style=for-the-badge&logo=Maestro&logoColor=black" alt="Maestro"/>
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="postman"/>
-<img src="https://img.shields.io/badge/LambdaTest-0089CF?style=for-the-badge&logo=lambdatest&logoColor=white" alt="lambdatest"/>
-<img src="https://img.shields.io/badge/Smoke Testing-4169E1?style=for-the-badge&logo=Smoke Testingl&logoColor=white" alt="Smoke Testing"/>
-<img src="https://img.shields.io/badge/Sanity Testing-4479A1?style=for-the-badge&logo=Sanity Testing&logoColor=white" alt="Sanity Testing"/>
+<img src="https://img.shields.io/badge/Burp Suite-0089CF?style=for-the-badge&logo=Burp Suite&logoColor=white" alt="Burp Suite"/>
+<img src="https://img.shields.io/badge/OWSAP ZAP-4169E1?style=for-the-badge&logo=OWSAP ZAP&logoColor=white" alt="OWSAP ZAP"/>
+<img src="https://img.shields.io/badge/DBeaver-4479A1?style=for-the-badge&logo=DBeaver&logoColor=white" alt="DBeaver"/>
 </div>
 
 </td>
@@ -105,7 +105,6 @@
 <br/>
 <div align="center">
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
 <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -126,6 +125,7 @@
 <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="jenkins"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="git"/>
 <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="jira"/>
+<img src="https://img.shields.io/badge/ClickUp-0052CC?style=for-the-badge&logo=ClickUp&logoColor=white" alt="ClickUp"/>
 <img src="https://img.shields.io/badge/Cloudflare R2-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Cloudflare R2"/>
 </div>
 
